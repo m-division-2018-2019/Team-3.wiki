@@ -23,8 +23,11 @@ The Information about the problems faced by the blind people can be gathered thr
  	* braille genetaring printers
  	* braille press writing slates
  	* braille pin pressers
+
+![](https://www.geocachingtoolbox.com/pages/codeTables/braille.png)
 * ## Blinds sticks-to help the blind people walk in public places independently.
 * ## Audio instructing Modules
+***
 
 # Explorable Areas to help the blind people
 
