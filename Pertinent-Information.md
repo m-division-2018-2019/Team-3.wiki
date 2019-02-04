@@ -45,6 +45,35 @@ Hence here we can employ obstacle avoiding robots to help the blind in guiding t
 * An Obstacle Avoiding Robot is an Arduino based robot that uses Ultrasonic range finder sensors to avoid collisions.
 * There are many types of mobile robot navigation techniques like path planning, self – localization and map interpreting. An Obstacle Avoiding Robot is a type of autonomous mobile robot that avoids collision with unexpected obstacles.
 
-![](https://github.com/m-division-2018-2019/Team-3/blob/master/Obstacle-Avoiding-Robot-using-Arduino-Image-1-760x440.jpg
+![](https://github.com/m-division-2018-2019/Team-3/blob/master/Obstacle-Avoiding-Robot-using-Arduino-Image-1-760x440.jpg)
 ## Circuit Diagram
 ![](https://www.electronicshub.org/wp-content/uploads/2015/12/Obstacle-Avoiding-Robot-using-Arduino-Circuit-1.jpg)
+
+***
+### Hardware Required
+* Arduino Uno  
+* Ultrasonic Range Finder Sensor – HC – SR04
+* Motor Driver IC – L293D  
+* Servo Motor (Tower Pro SG90)  
+* Geared Motors x 2 
+* Power Supply 
+* Battery Connector
+* Battery Holder
+* Blind Stick
+* Audio output
+* Buzzer
+## Component Description
+
+|Component| Working|
+|---------|--------|
+| Arduino Uno ![](https://www.electronicshub.org/wp-content/uploads/2015/12/Arduino-Uno-Board.jpg)|Arduino Uno is an ATmega 328p Microcontroller based prototyping board.|
+|HC – SR04![](https://www.electronicshub.org/wp-content/uploads/2015/12/Ultrasonic-Sensor.jpg)|It is an Ultrasonic Range Finder Sensor. It is a non-contact based distance measurement system|
+
+***
+
+
+
+## The Mechanism Behind its Working
+When the robot is powered on, both the motors of the robot will run normally and the robot moves forward. During this time, the ultrasonic sensor continuously calculate the distance between the robot and the reflective surface.
+This information is processed by the Arduino. If the distance between the robot and the obstacle is less than 15cm, the Robot stops and scans in left and right directions for new distance using Servo Motor and Ultrasonic Sensor. If the distance towards the left side is more than that of the right side, the robot will prepare for a left turn. But first, it backs up a little bit and then activates the Left Wheel Motor in reversed in direction. 
+Similarly, if the right distance is more than that of the left distance, the Robot prepares right rotation.  This process continues forever and the robot keeps on moving without hitting any obstacle.![](https://cdn.instructables.com/FM1/DYW4/J5SFXVDW/FM1DYW4J5SFXVDW.MEDIUM.jpg)
