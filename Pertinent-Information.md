@@ -1,17 +1,17 @@
 # The Actual Problem
 
 The life of a blind in our society is very hard. Due to lack of vision, they are not able to do basic works like reading, writing, identification of objects, or moving around independently.
-They always need someone to be around them to help. hence we need to substitue tecnology as a helper for these specially able people and make their life eaiser.
+They always need someone to be around them to help. hence we need to substitute technology as a helper for these specially able people and make their life easier.
 
 ***
 
-# Sorce of Information regarding the problem
+# Source of Information regarding the problem
 
 The Information about the problems faced by the blind people can be gathered through the following sources:
 * Local Schools For the Blind students.
 * Research Institutions working with the blind students.
 * doctors and subject experts
-* Ngos working with the Blind.
+* NGOs working with the Blind.
 * Information for internet
 * WHO's yearly journal published about the specially abled people
 
@@ -20,7 +20,7 @@ The Information about the problems faced by the blind people can be gathered thr
 # The Existing Solutions and Aids to Help the Blind people
 
 * ## Braille scripts- to help the blind people read and write 
- 	* braille genetaring printers
+ 	* braille generating printers
  	* braille press writing slates
  	* braille pin pressers
 
@@ -35,9 +35,16 @@ The Information about the problems faced by the blind people can be gathered thr
 * development of text to Braille converting machines.
 * Hard copy text extractors
 * path elevation detectors
+
 ***
-##Obstacle Avoiding robots to help the Blind
-Wheneever a blind person needs to walk around n some public place he needs someone to guide him. In the sense someone to tell him about the obstacles ahead, elevations, potholes, stagnant water, stray animals, and many other such obstacles.
+## Obstacle Avoiding robots to help the Blind
+Whenever a blind person needs to walk around n some public place he needs someone to guide him. In the sense someone to tell him about the obstacles ahead, elevations, potholes, stagnant water, stray animals, and many other such obstacles.
 Hence here we can employ obstacle avoiding robots to help the blind in guiding them to move independently.
-*an Obstacle Avoiding Robot is an Arduino based robot that uses Ultrasonic range finder sensors to avoid collisions.
-*There are many types of mobile robot navigation techniques like path planning, self – localization and map interpreting. An Obstacle Avoiding Robot is a type of autonomous mobile robot that avoids collision with unexpected obstacles.
+
+
+* An Obstacle Avoiding Robot is an Arduino based robot that uses Ultrasonic range finder sensors to avoid collisions.
+* There are many types of mobile robot navigation techniques like path planning, self – localization and map interpreting. An Obstacle Avoiding Robot is a type of autonomous mobile robot that avoids collision with unexpected obstacles.
+
+![](https://github.com/m-division-2018-2019/Team-3/blob/master/Obstacle-Avoiding-Robot-using-Arduino-Image-1-760x440.jpg
+## Circuit Diagram
+![](https://www.electronicshub.org/wp-content/uploads/2015/12/Obstacle-Avoiding-Robot-using-Arduino-Circuit-1.jpg)
