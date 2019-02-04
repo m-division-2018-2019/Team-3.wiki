@@ -35,3 +35,9 @@ The Information about the problems faced by the blind people can be gathered thr
 * development of text to Braille converting machines.
 * Hard copy text extractors
 * path elevation detectors
+***
+##Obstacle Avoiding robots to help the Blind
+Wheneever a blind person needs to walk around n some public place he needs someone to guide him. In the sense someone to tell him about the obstacles ahead, elevations, potholes, stagnant water, stray animals, and many other such obstacles.
+Hence here we can employ obstacle avoiding robots to help the blind in guiding them to move independently.
+*an Obstacle Avoiding Robot is an Arduino based robot that uses Ultrasonic range finder sensors to avoid collisions.
+*There are many types of mobile robot navigation techniques like path planning, self – localization and map interpreting. An Obstacle Avoiding Robot is a type of autonomous mobile robot that avoids collision with unexpected obstacles.
