@@ -76,4 +76,5 @@ Hence here we can employ obstacle avoiding robots to help the blind in guiding t
 ## The Mechanism Behind its Working
 When the robot is powered on, both the motors of the robot will run normally and the robot moves forward. During this time, the ultrasonic sensor continuously calculate the distance between the robot and the reflective surface.
 This information is processed by the Arduino. If the distance between the robot and the obstacle is less than 15cm, the Robot stops and scans in left and right directions for new distance using Servo Motor and Ultrasonic Sensor. If the distance towards the left side is more than that of the right side, the robot will prepare for a left turn. But first, it backs up a little bit and then activates the Left Wheel Motor in reversed in direction. 
-Similarly, if the right distance is more than that of the left distance, the Robot prepares right rotation.  This process continues forever and the robot keeps on moving without hitting any obstacle.![](https://cdn.instructables.com/FM1/DYW4/J5SFXVDW/FM1DYW4J5SFXVDW.MEDIUM.jpg)
+Similarly, if the right distance is more than that of the left distance, the Robot prepares right rotation.  This process continues forever and the robot keeps on moving without hitting any obstacle.!
+[](https://cdn.instructables.com/FM1/DYW4/J5SFXVDW/FM1DYW4J5SFXVDW.MEDIUM.jpg)
