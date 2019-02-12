@@ -1,0 +1,3 @@
+# Conceptual Design
+## Task 2.1 : For the video shown, formulate the problem definition by listing objectives, constrains and functions.
+"Design a **PETBOT(blind stick)** that will show the direction and the path and should cost under Rs.3000. It must be portable, foldable and easy to carry. The stick must weigh about 1Kg and should be of size about 1x1 ft. The bot should have a battery backup of upto 4hrs and should be able to charge with a mobile charger. The device should take inputs from the user about the direction in which the user want to go, and should notify the upcoming obstacles with a buzzer or vibration and can be seen by other pedestrian in the dark. It should also detect elevations coming the path and should also detect stagnant water.
