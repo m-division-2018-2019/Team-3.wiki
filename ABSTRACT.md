@@ -1,1 +1,4 @@
-GG
+# OVERVIEW 
+Our need statement was Braille generator. We as a team wanted to come up with a different project for the blind people. Our project is PET BOT, thi bot helps the blind person to walk safely on the roads. It contains four sensors, three detect the obstacle and one detects the hight or altitude.The sensor detects the obstacle in three directions i.e right, left, and straight and stop the movement of the bot. There is a joystick mounted on the handle which helps in directions. 
+A buzzer is also added to give the signal to the blind person who is using the bot. And a vibrator is is fixed on the stick so that the blind can feel the vibration and understand that an obstacle is detected and he/she has to change the direction.
+ 
